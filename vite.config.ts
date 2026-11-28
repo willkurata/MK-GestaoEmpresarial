@@ -35,6 +35,13 @@ export default defineConfig({
         }),
     ]),
     server: {
+        // Mesmo quando o Vite escuta em 0.0.0.0 (ex.: `--host`), o endereço
+        // gravado em public/hot precisa ser acessível pelo navegador: Chrome e
+        // Edge bloqueiam requisições para 0.0.0.0, o que deixava a página sem
+        // JS (tela preta no login, site em branco).
+        hmr: {
+            host: process.env.VITE_HMR_HOST ?? '127.0.0.1',
+        },
         watch: {
             ignored: [
                 '**/.agents/**',
