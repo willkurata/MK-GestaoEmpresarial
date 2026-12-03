@@ -1,40 +1,44 @@
-# Totem de Impressao Autonoma 24h
+# Totem de Impressão Autônoma 24h — Frontend
 
-Epic: WIL-48 | Status: Ativo
+Ticket: WIL-47 (frontend) · Backend: WIL-46 · Projeto: WIL-48 (Toten)
 
-## Descricao
-Totem de impressao autonoma para lan house. Cliente le QR code, abre pagina no celular, envia arquivo, ajusta layout e quantidade de copias, paga via Pix e retira na boquinha do totem 24h.
+Projeto independente do MK Gestão, do Site MK Negócios e do CyberCoffe. Este
+diretório (`totem/`) contém apenas o frontend do totem.
 
-## Tickets Vinculados
+## Fluxo
 
-| Ticket | Titulo | Status | Prioridade |
-|--------|--------|--------|------------|
-| WIL-45 | Totem de Impressao Autonoma 24h | Backlog | Alta |
-| WIL-46 | Pesquisa Back — Tecnologias para Totem de Impressao | Concluido | Alta |
-| WIL-47 | Pesquisa Front — Tecnologias e UX para Totem de Impressao | Concluido | Alta |
+O cliente lê o QR code do totem, abre a página no celular, envia o arquivo,
+ajusta o layout e a quantidade de cópias, paga via Pix e retira a impressão no
+totem.
 
-## Frontend (WIL-47)
+## Rotas (hash router, `src/router.ts`)
 
-Telas implementadas:
-- Check-in: selecao de estacao, plano, reservar
-- Maquina: timer gigante com anel de progresso
-- Painel admin: dashboard com metricas
+| Rota | Tela |
+|------|------|
+| `#/` | Página de demonstração |
+| `#/totem/:code` | Tela do totem (16:9, sem toque): QR rotativo, fila, preços, status da impressora |
+| `#/t/:code?t=token` | Entrada pelo QR, cria o pedido em rascunho |
+| `#/pedido/:id` | Pedido no celular: envio → layout → Pix → acompanhamento → resultado |
 
-## Backend (WIL-46)
+## Estrutura
 
-- Geracao de QR code
-- Recebimento de arquivos para impressao
-- Fila de impressao
-- Integracao com impressora termica/jato de tinta
-- Gerenciamento de fila de impressao
+- `src/api/`: contrato (`contract.ts`), adaptador HTTP (`http.ts`) e modo demo (`demo.ts`)
+- `src/pages/`: `KioskScreen`, `EntryPage`, `OrderPage` e as etapas em `pages/mobile/`
+- `src/lib/`: preço, formatação, QR e status da impressora (testados em `tests/lib.test.ts`)
+
+O contrato da API segue os Resources do backend (`app/Http/Resources/Totem/*`, worktree `totem-back`).
+
+## Verificação (da raiz do repositório)
+
+```
+node --experimental-strip-types --test totem/tests/lib.test.ts
+npx vue-tsc --noEmit -p totem/tsconfig.json
+npx vite build --config totem/vite.config.ts
+```
 
 ## Worktrees
 
-| Worktree | Ticket | Estado |
+| Worktree | Branch | Ticket |
 |----------|--------|--------|
-| totem-back | WIL-46 | working |
-| totem-front | WIL-47 | working |
-
----
-
-Ultima atualizacao: 21/11/2026
+| totem-front | `willkurata/totem-front` | WIL-47 |
+| totem-back | `willkurata/totem-back` | WIL-46 |
