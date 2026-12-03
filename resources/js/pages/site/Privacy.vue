@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import PageHero from '@/components/site/PageHero.vue';
 import SeoHead from '@/components/site/SeoHead.vue';
-import { useSite } from '@/composables/useSite';
+import { useSite } from '@/composables/site/useSite';
 
 const site = useSite();
 </script>

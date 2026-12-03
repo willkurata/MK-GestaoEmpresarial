@@ -2,7 +2,7 @@
 import { router } from '@inertiajs/vue3';
 import { MapPin, MessageCircle, Search } from '@lucide/vue';
 import { reactive } from 'vue';
-import { useSite } from '@/composables/useSite';
+import { useSite } from '@/composables/site/useSite';
 import { whatsappUrl } from '@/lib/site';
 import { index as properties } from '@/routes/site/properties';
 import type { PropertyPurpose } from '@/types/site';

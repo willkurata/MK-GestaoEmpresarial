@@ -6,7 +6,7 @@ import PageHero from '@/components/site/PageHero.vue';
 import PropertyCard from '@/components/site/PropertyCard.vue';
 import SeoHead from '@/components/site/SeoHead.vue';
 import SiteButton from '@/components/site/SiteButton.vue';
-import { useSite } from '@/composables/useSite';
+import { useSite } from '@/composables/site/useSite';
 import { purposeLabels, whatsappUrl } from '@/lib/site';
 import { index } from '@/routes/site/properties';
 import type {

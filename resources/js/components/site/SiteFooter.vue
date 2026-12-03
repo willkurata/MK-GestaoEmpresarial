@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { Link } from '@inertiajs/vue3';
 import SiteLogo from '@/components/site/SiteLogo.vue';
-import { useSite } from '@/composables/useSite';
+import { useSite } from '@/composables/site/useSite';
 import { whatsappUrl } from '@/lib/site';
 import { about, accounting, business, contact, privacy } from '@/routes/site';
 import { index as properties } from '@/routes/site/properties';

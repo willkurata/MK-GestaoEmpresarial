@@ -13,7 +13,7 @@ class HomeController extends Controller
      *
      * Contrato com o backend de imóveis (WIL-17/WIL-18): `featured_properties`
      * recebe até 6 imóveis publicados no formato PropertySummary
-     * (resources/js/types/site.ts). Enquanto o cadastro não existir, a lista
+     * (resources/js/types/site/index.ts). Enquanto o cadastro não existir, a lista
      * fica vazia e a página exibe apenas os serviços.
      */
     public function __invoke(): Response

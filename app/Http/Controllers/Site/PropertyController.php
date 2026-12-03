@@ -12,7 +12,7 @@ use Inertia\Response;
 /**
  * Vitrine pública de imóveis.
  *
- * O frontend já consome o contrato descrito em resources/js/types/site.ts.
+ * O frontend já consome o contrato descrito em resources/js/types/site/index.ts.
  * O backend (WIL-17/WIL-18) substitui as consultas vazias abaixo por imóveis
  * publicados, mantendo os nomes e formatos das props.
  */

@@ -4,7 +4,7 @@ import { Menu, X } from '@lucide/vue';
 import { onUnmounted, ref } from 'vue';
 import SiteLogo from '@/components/site/SiteLogo.vue';
 import { useCurrentUrl } from '@/composables/useCurrentUrl';
-import { useSite } from '@/composables/useSite';
+import { useSite } from '@/composables/site/useSite';
 import { about, accounting, business, contact, home } from '@/routes/site';
 import { index as properties } from '@/routes/site/properties';
 

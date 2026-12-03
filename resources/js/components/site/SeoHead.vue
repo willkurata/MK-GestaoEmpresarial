@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { Head, usePage } from '@inertiajs/vue3';
 import { computed } from 'vue';
-import { useSite } from '@/composables/useSite';
+import { useSite } from '@/composables/site/useSite';
 
 const props = defineProps<{
     title: string;

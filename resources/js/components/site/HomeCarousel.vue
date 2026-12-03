@@ -10,7 +10,7 @@ import type { Component } from 'vue';
 import { computed, onMounted, onUnmounted, ref } from 'vue';
 import BrandBars from '@/components/site/BrandBars.vue';
 import SiteButton from '@/components/site/SiteButton.vue';
-import { useSite } from '@/composables/useSite';
+import { useSite } from '@/composables/site/useSite';
 import { whatsappUrl } from '@/lib/site';
 import type { RouteDefinition } from '@/wayfinder';
 

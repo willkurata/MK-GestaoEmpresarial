@@ -19,7 +19,7 @@ import PropertyCard from '@/components/site/PropertyCard.vue';
 import SectionHeading from '@/components/site/SectionHeading.vue';
 import SeoHead from '@/components/site/SeoHead.vue';
 import SiteButton from '@/components/site/SiteButton.vue';
-import { useSite } from '@/composables/useSite';
+import { useSite } from '@/composables/site/useSite';
 import { serviceWhatsappMessage, whatsappUrl } from '@/lib/site';
 import { about, accounting, business, contact } from '@/routes/site';
 import { index as properties } from '@/routes/site/properties';

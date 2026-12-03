@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { MessageCircle } from '@lucide/vue';
 import { computed } from 'vue';
-import { useSite, useWhatsappContext } from '@/composables/useSite';
+import { useSite, useWhatsappContext } from '@/composables/site/useSite';
 import { whatsappUrl } from '@/lib/site';
 
 const site = useSite();

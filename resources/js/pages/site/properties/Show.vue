@@ -14,7 +14,7 @@ import {
 import { computed, ref } from 'vue';
 import SeoHead from '@/components/site/SeoHead.vue';
 import SiteButton from '@/components/site/SiteButton.vue';
-import { useSite, useWhatsappContext } from '@/composables/useSite';
+import { useSite, useWhatsappContext } from '@/composables/site/useSite';
 import {
     formatPrice,
     propertyWhatsappMessage,
